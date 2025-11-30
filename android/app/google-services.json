@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1079826325494",
+    "project_id": "manajemen-inventaris-1a900",
+    "storage_bucket": "manajemen-inventaris-1a900.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079826325494:android:05933c497dc0da1f5631d7",
+        "android_client_info": {
+          "package_name": "com.example.manajemen_inventaris"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU7dUBxAXtxuEUs7DscI_7aX35w8x_UKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
